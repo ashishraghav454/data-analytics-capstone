@@ -1,0 +1,155 @@
+
+=== Rows and columns ===
+(541909, 8)
+
+=== Data types ===
+InvoiceNo                 str
+StockCode                 str
+Description            object
+Quantity                int64
+InvoiceDate    datetime64[us]
+UnitPrice             float64
+CustomerID            float64
+Country                   str
+dtype: object
+
+=== Missing values ===
+InvoiceNo           0
+StockCode           0
+Description      1454
+Quantity            0
+InvoiceDate         0
+UnitPrice           0
+CustomerID     135080
+Country             0
+dtype: int64
+
+=== Duplicate rows ===
+5268
+
+=== Shape after cleaning ===
+(522504, 12)
+
+=== Missing values after cleaning ===
+InvoiceNo      0
+StockCode      0
+Description    0
+Quantity       0
+InvoiceDate    0
+UnitPrice      0
+CustomerID     0
+Country        0
+Revenue        0
+Month          0
+Weekday        0
+Hour           0
+dtype: int64
+
+=== Descriptive statistics ===
+        Quantity  UnitPrice    Revenue       Hour
+count  522504.00  522504.00  522504.00  522504.00
+mean       10.64       3.27      19.61      13.08
+std       156.60       4.39     269.95       2.44
+min         1.00       0.04       0.06       6.00
+25%         1.00       1.25       3.90      11.00
+50%         4.00       2.08       9.90      13.00
+75%        12.00       4.13      17.70      15.00
+max     80995.00     649.50  168469.60      20.00
+
+=== Correlation ===
+           Quantity  UnitPrice  Revenue  Hour
+Quantity       1.00      -0.02     0.92 -0.02
+UnitPrice     -0.02       1.00     0.06  0.02
+Revenue        0.92       0.06     1.00 -0.02
+Hour          -0.02       0.02    -0.02  1.00
+
+=== Outliers in Quantity ===
+26815 rows above 28.50
+
+=== Outliers in UnitPrice ===
+35744 rows above 8.45
+
+=== Outliers in Revenue ===
+41118 rows above 38.40
+
+=== Total revenue (GBP) ===
+10246820.87
+
+=== Total orders ===
+19773
+
+=== Known customers ===
+4334
+
+=== Average order value ===
+518.22
+
+=== Monthly revenue ===
+Month
+2010-12     775572.0
+2011-01     670362.0
+2011-02     507783.0
+2011-03     689708.0
+2011-04     515355.0
+2011-05     739914.0
+2011-06     737559.0
+2011-07     688145.0
+2011-08     724197.0
+2011-09    1028314.0
+2011-10    1103311.0
+2011-11    1452113.0
+2011-12     614488.0
+
+=== Top 10 products ===
+Description
+REGENCY CAKESTAND 3 TIER              174157.0
+PAPER CRAFT , LITTLE BIRDIE           168470.0
+WHITE HANGING HEART T-LIGHT HOLDER    106237.0
+PARTY BUNTING                          99445.0
+JUMBO BAG RED RETROSPOT                94160.0
+MEDIUM CERAMIC TOP STORAGE JAR         81701.0
+RABBIT NIGHT LIGHT                     66870.0
+PAPER CHAIN KIT 50'S CHRISTMAS         64876.0
+ASSORTED COLOUR BIRD ORNAMENT          58928.0
+CHILLI LIGHTS                          54096.0
+
+=== Top 10 countries ===
+Country
+United Kingdom    8724045.0
+Netherlands        283889.0
+EIRE               270851.0
+Germany            205381.0
+France             184493.0
+Australia          138104.0
+Spain               55707.0
+Switzerland         53066.0
+Japan               37416.0
+Belgium             36927.0
+
+=== Revenue by weekday ===
+Weekday
+Monday       1682764.0
+Tuesday      2084917.0
+Wednesday    1782236.0
+Thursday     2131558.0
+Friday       1767034.0
+Saturday           0.0
+Sunday        798312.0
+
+=== Revenue by hour ===
+Hour
+6           4.0
+7       30469.0
+8      279298.0
+9      955625.0
+10    1401724.0
+11    1196788.0
+12    1412918.0
+13    1220334.0
+14    1119611.0
+15    1273684.0
+16     708470.0
+17     440890.0
+18     139076.0
+19      49099.0
+20      18831.0
