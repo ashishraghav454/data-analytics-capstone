@@ -37,6 +37,7 @@ df = df.drop_duplicates()
 df = df[~df["InvoiceNo"].str.startswith("C")]           # cancelled orders
 df = df[(df["Quantity"] > 0) & (df["UnitPrice"] > 0)]   # incorrect records
 df = df[df["StockCode"].str.match(r"^\d{5}")].copy()    # postage, fees etc. are not products
+df = df[df["Quantity"] < 70000]                         # 2 huge orders that were later cancelled
 df["Description"] = df["Description"].fillna("Unknown").astype(str).str.strip()
 df["CustomerID"] = df["CustomerID"].astype("Int64").astype("string").fillna("Guest")
 
